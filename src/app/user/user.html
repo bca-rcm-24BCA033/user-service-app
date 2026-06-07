@@ -1,0 +1,61 @@
+<div class="container">
+
+<h1>User Directory</h1>
+
+<input
+
+class="search"
+
+type="text"
+
+placeholder="Search User"
+
+[(ngModel)]="search"
+
+(input)="filterUsers()">
+
+<div
+class="loading"
+*ngIf="loading">
+
+Loading...
+
+</div>
+
+<div class="cards">
+
+<div
+
+class="card"
+
+*ngFor="let user of filteredUsers">
+
+<h2>{{user.name}}</h2>
+
+<p>
+
+Email:
+
+{{user.email}}
+
+</p>
+
+<p>
+
+Website:
+
+{{user.website}}
+
+</p>
+
+<span>
+
+Active User
+
+</span>
+
+</div>
+
+</div>
+
+</div>
